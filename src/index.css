@@ -19,3 +19,8 @@ body {
   /* This works because --color-primary is defined in the theme above */
   @apply bg-primary text-white;
 }
+
+@utility container {
+  margin-inline: auto; /* This centers the container */
+  padding-inline: 1rem; /* Adds default padding */
+}
