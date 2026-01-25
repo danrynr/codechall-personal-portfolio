@@ -1,32 +1,58 @@
-import React from 'react';
-import profilePic from '../assets/react.svg'; // Placeholder, replace with actual image
+import React from "react";
+import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 
 const Hero = () => {
   return (
-    <section id="hero" className="flex flex-col items-center justify-center min-h-screen bg-gray-900 text-white p-4">
-      <img
-        src={profilePic}
-        alt="Developer's Photo"
-        className="w-32 h-32 rounded-full mb-6 border-4 border-blue-500"
-      />
-      <h1 className="text-5xl font-bold mb-3">John Doe</h1>
-      <h2 className="text-2xl text-blue-300 mb-4">Full-Stack Web Developer</h2>
-      <p className="text-lg text-center max-w-2xl mb-8">
-        Building scalable and high-performance web solutions for your business needs, with a focus on user experience and robust architecture.
-      </p>
-      <div className="flex space-x-4">
-        <a
-          href="#portfolio"
-          className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-full transition duration-300"
-        >
-          View Portfolio
-        </a>
-        <a
-          href="#contact"
-          className="bg-gray-700 hover:bg-gray-600 text-white font-bold py-3 px-6 rounded-full transition duration-300"
-        >
-          Contact Me
-        </a>
+    <section
+      id="hero"
+      className="flex flex-col md:flex-row items-center justify-between min-h-screen"
+    >
+      <div className="md:w-1/2 text-center md:text-left mb-10 md:mb-0">
+        <h1 className="text-5xl md:text-7xl font-bold mb-4">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-600">
+            Daniel Reynard Kurniawan
+          </span>
+        </h1>
+        <h2 className="text-2xl md:text-3xl text-gray-300 mb-6">
+          Full-Stack Web Developer
+        </h2>
+        <p className="text-lg text-gray-400 max-w-xl mx-auto md:mx-0 mb-8">
+          I build beautiful and functional websites. Let's work together to
+          bring your ideas to life.
+        </p>
+        <div className="flex justify-center md:justify-start space-x-6">
+          <a
+            href="https://github.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-400 hover:text-accent transition duration-300"
+          >
+            <FaGithub size={30} />
+          </a>
+          <a
+            href="https://linkedin.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-400 hover:text-accent transition duration-300"
+          >
+            <FaLinkedin size={30} />
+          </a>
+          <a
+            href="https://twitter.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-400 hover:text-accent transition duration-300"
+          >
+            <FaTwitter size={30} />
+          </a>
+        </div>
+      </div>
+      <div className="md:w-1/2 flex justify-center">
+        <img
+          src="https://picsum.photos/seed/picsum/400/400"
+          alt="Developer's Photo"
+          className="rounded-full w-80 h-80 md:w-96 md:h-96 object-cover border-4 border-accent"
+        />
       </div>
     </section>
   );

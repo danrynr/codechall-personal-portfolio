@@ -1,7 +1,6 @@
 import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import About from './components/About';
 import Skills from './components/Skills';
 import Portfolio from './components/Portfolio';
 import Experience from './components/Experience';
@@ -12,16 +11,29 @@ import Contact from './components/Contact';
 
 function App() {
   return (
-    <div className="bg-gray-900 text-white min-h-screen">
+    <>
       <Navbar />
-      <Hero />
-      <About />
-      <Skills />
-      <Portfolio />
-      <Experience />
-      <Testimonials />
-      <Contact />
-    </div>
+      <main className="container">
+        <section id="hero">
+          <Hero />
+        </section>
+        <section id="skills">
+          <Skills />
+        </section>
+        <section id="portfolio">
+          <Portfolio />
+        </section>
+        <section id="experience">
+          <Experience />
+        </section>
+        <section id="testimonials">
+          <Testimonials />
+        </section>
+        <section id="contact">
+          <Contact />
+        </section>
+      </main>
+    </>
   );
 }
 

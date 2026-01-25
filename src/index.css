@@ -1,3 +1,21 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+/* Define your theme variables here */
+@theme {
+  --color-primary: #0a0a0a;
+  --color-accent: #b809c3;
+
+  /* Configure container behavior */
+  --container-center: true;
+  --container-padding: 1rem;
+  --container-padding-sm: 2rem;
+  --container-padding-lg: 4rem;
+  --container-padding-xl: 5rem;
+  --container-padding-2xl: 6rem;
+}
+
+/* Now you can use the variables */
+body {
+  /* This works because --color-primary is defined in the theme above */
+  @apply bg-primary text-white;
+}
